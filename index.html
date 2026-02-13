@@ -3,52 +3,250 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Cabinet</title>
+    <!--bootstrap css-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!--Custom css-->
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
-    <header class="hdr-top">
-      <p class="hdr-top-para">FREE SHIPPING OVER $35*</p>
-    </header>
+    <!--bootstrap JS-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
 
-    <header class="hdr-bottom">
-      <div class="hdr-btm-container">
-        <nav>
-          <div class="hdr-name">
-            <h1>CabinetMark LLC</h1>
+    <!-- Button trigger modal -->
+    <!-- <button
+      type="button"
+      class="btn btn-primary"
+      data-bs-toggle="modal"
+      data-bs-target="#exampleModal"
+    >
+      Launch demo modal
+    </button> -->
+
+    <!-- Modal -->
+    <!-- <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5 me-auto ms-auto" id="exampleModalLabel">
+              Welcome to Cabinetmark LLC
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
           </div>
-          <div class="navbar-collapse1">
-            <ul>
-              <li class="nav-items">
-                <a class="nav-links" href="">Home</a>
-              </li>
-              <li class="nav-items">
-                <a class="nav-links" href="">Shop now</a>
-              </li>
-              <li class="nav-items">
-                <a class="nav-links" href="">About Us</a>
-              </li>
-              <li class="nav-items">
-                <a class="nav-links" href="">Contact Us</a>
-              </li>
-              <li class="nav-items">
-                <a class="nav-links" href="">Blog</a>
-              </li>
-            </ul>
+          <div class="modal-body">
+            Hello if you are seeing this then its a launch type modal used on
+            CabinetMark LLC
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">know more</button>
+          </div>
+        </div>
+      </div>
+    </div> -->
 
-            <div class="navbar-collapse2">
-              <img src="" alt="" />
-              <img src="" alt="" />
-              <div class="navbar-collapse2-items">
-                <div class="navbar-collapse2-image">
-                  <img src="" alt="" />
-                  <a href="">Cart: 0 item(s)</a>
+    <!----------------------------------------------------------------------------------->
+
+    <header>
+      <div class="hdr-top">
+        <p class="hdr-top-para">FREE SHIPPING OVER $35*</p>
+      </div>
+
+      <div class="hdr-bottom">
+        <div class="hdr-btm-container">
+          <nav>
+            <div class="hdr-name">
+              <a href=""><img src="./assets/CabinetMark LLC.png" alt="" /> </a>
+            </div>
+            <div class="navbar-collapse1">
+              <ul>
+                <li class="nav-items1">
+                  <a class="nav-links1" href="">Home</a>
+                </li>
+                <li class="nav-items">
+                  <a class="nav-links" href="">Shop now</a>
+                </li>
+                <li class="nav-items">
+                  <a class="nav-links" href="">About Us</a>
+                </li>
+                <li class="nav-items">
+                  <a class="nav-links" href="">Contact Us</a>
+                </li>
+                <li class="nav-items">
+                  <a class="nav-links" href="">Blog</a>
+                </li>
+              </ul>
+
+              <div class="navbar-collapse2">
+                <div class="navbar-collapse2-items">
+                  <div class="navbar-collapse2-image">
+                    <a href="">
+                      <img class="search" src="./assets/Search.png" alt="" />
+                      <img
+                        class="usericon"
+                        src="./assets/iconoir_user.png"
+                        alt=""
+                      />
+                    </a>
+                    <a class="cart" href="">
+                      <img
+                        class="bagicon"
+                        src="./assets/teenyicons_bag-outline.png"
+                        alt=""
+                      />
+                      <strong>Cart:</strong> 0 item(s)</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+      <!-------Banner-section----------->
+
+      <main class="main-banner-section">
+        <!-- <div class="container"> -->
+        <section class="banner-section">
+          <div class="banner-card">
+            <p class="banner-hdr">factory direct pricing</p>
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy
+            </p>
+            <div class="btn">
+              <a class="banner-btn text-center" href=""
+                >Explore doors
+                <img src="./assets/Vector.png" alt="" />
+              </a>
+            </div>
+          </div>
+        </section>
+        <!-- </div> -->
+      </main>
+    </header>
+    <!--------------Products-section------------------>
+    <section class="products-section">
+      <div class="container">
+        <div class="product-cntn">
+          <div class="product-hdr">
+            <p>Featured Products</p>
+          </div>
+          <div class="product-subhdr">
+            <p>top products</p>
+
+            <div class="arrow">
+              <img src="./assets/ep_arrow-left-bold.png" alt="" />
+              <img src="./assets/ep_arrow-left-bold (1).png" alt="" />
+            </div>
+          </div>
+          <img src="./assets/Group 1707489325.png" alt="" />
+        </div>
+
+        <div class="product-card">
+          <div class="product-card-cntn">
+            <div class="row">
+              <div class="col-3">
+                <div class="product-card-items1">
+                  <div class="card-img">
+                    <img src="./assets/card1.png" alt="" />
+                  </div>
+                  <div class="star">
+                    <img src="./assets/star.png" alt="" />
+                  </div>
+                  <div class="card-cntn">
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Turpis dignissim.
+                    </p>
+                    <p>Price $229.00</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-3">
+                <div class="product-card-items2">
+                  <div class="card-img">
+                    <img src="./assets/card2.png" alt="" />
+                  </div>
+                  <div class="star">
+                    <img src="./assets/star.png" alt="" />
+                  </div>
+                  <div class="card-cntn">
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Turpis dignissim.
+                    </p>
+                    <p>Price $229.00</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-3">
+                <div class="product-card-items3">
+                  <div class="card-img">
+                    <img src="./assets/card3.png" alt="" />
+                  </div>
+                  <div class="star">
+                    <img src="./assets/star.png" alt="" />
+                  </div>
+                  <div class="card-cntn">
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Turpis dignissim.
+                    </p>
+                    <p>Price $229.00</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-3">
+                <div class="product-card-items4">
+                  <div class="card-img">
+                    <img src="./assets/card4.png" alt="" />
+                  </div>
+                  <div class="star">
+                    <img src="./assets/star.png" alt="" />
+                  </div>
+                  <div class="card-cntn">
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Turpis dignissim.
+                    </p>
+                    <p>Price $229.00</p>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </nav>
+        </div>
       </div>
-    </header>
+    </section>
   </body>
 </html>
